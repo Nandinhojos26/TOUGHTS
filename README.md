@@ -1,0 +1,2 @@
+# TOUGHTS
+Criação de Pensamentos
